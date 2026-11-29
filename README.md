@@ -1,10 +1,10 @@
 <h1>👋🏽 Welcome!<a href="https://github.com/OmitNomis/"> <img src="https://visitor-badge.laobi.icu/badge?page_id=OmitNomis" alt="Visitors"></a></h1>
 
-<i><p style="font-size: 0.6rem; color:gray">(Last Updated: Saturday 28 November at 07:11 UTC)</p></i>
+<i><p style="font-size: 0.6rem; color:gray">(Last Updated: Sunday 29 November at 06:44 UTC)</p></i>
 
 <h3> Daily Quote </h3>
-<b><p>The ruler must be a philosopher as well as a king; and he must govern unwillingly, because he loves philosophy better than dominion.</p></b>
-<i><caption style="font-size: 0.8rem; color:gray;">- Marcus Aurelius</caption></i>
+<b><p>To have may be taken from us, to have had, never. A man is thankless in the highest degree if, after losing something, he feels no obligation for having received it.</p></b>
+<i><caption style="font-size: 0.8rem; color:gray;">- Seneca</caption></i>
 
 
 <hr>
